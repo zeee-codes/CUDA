@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #020617;
+  color: #f8fafc;
+  font-family: Inter, Segoe UI, system-ui, sans-serif;
+}
+
+@keyframes loader-rotate {
+  0% {
+    transform: rotate(90deg);
+    box-shadow:
+      0 10px 20px 0 #fff inset,
+      0 20px 30px 0 #ad5fff inset,
+      0 60px 60px 0 #471eec inset;
+  }
+  50% {
+    transform: rotate(270deg);
+    box-shadow:
+      0 10px 20px 0 #fff inset,
+      0 20px 10px 0 #d60a47 inset,
+      0 40px 60px 0 #311e80 inset;
+  }
+  100% {
+    transform: rotate(450deg);
+    box-shadow:
+      0 10px 20px 0 #fff inset,
+      0 20px 30px 0 #ad5fff inset,
+      0 60px 60px 0 #471eec inset;
+  }
+}
+
+@keyframes loader-letter-anim {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: translateY(0);
+  }
+  20% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+  40% {
+    opacity: 0.7;
+    transform: translateY(0);
+  }
+}
+
+.loader-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  padding: 0.9rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(196, 181, 253, 0.32);
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+.loader-letter {
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #ede9fe;
+  animation: loader-letter-anim 1.8s ease-in-out infinite;
+}
+
+.loader {
+  margin-left: 0.45rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  animation: loader-rotate 1.6s linear infinite;
+}
+
+@keyframes CUDA-orb-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+@keyframes CUDA-wave-glow {
+  0%,
+  100% {
+    filter: brightness(0.92);
+  }
+  50% {
+    filter: brightness(1.16);
+  }
+}
+
+.CUDA-orb {
+  animation: CUDA-orb-breathe 3.4s ease-in-out infinite;
+  box-shadow: 0 0 24px rgba(139, 92, 246, 0.36);
+}
+
+.CUDA-wave-bar {
+  transform-origin: bottom center;
+  transition:
+    transform 120ms linear,
+    opacity 120ms linear;
+  animation: CUDA-wave-glow 1.8s ease-in-out infinite;
+}
+

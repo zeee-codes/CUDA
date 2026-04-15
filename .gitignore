@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+data/memory/
+logs/
+cuda-ui/node_modules/
+cuda-ui/.next/
+cuda-ui/tsconfig.tsbuildinfo
+temp/
+

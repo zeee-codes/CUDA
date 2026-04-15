@@ -1,0 +1,107 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                    CUDA WEB-ONLY MODE                          ║
+║                     QUICK START GUIDE                            ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+📌 WHAT CHANGED:
+   ✓ Terminal UI completely removed
+   ✓ Web browser dashboard only (http://127.0.0.1:8766)
+   ✓ No terminal dashboard clutter (only one backend startup console)
+   ✓ All voice/command feedback via browser UI
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 TO RUN CUDA:
+
+   Option 0 (One-click desktop launcher):
+   ──────────────────────────────────────
+   Double-click: C:\Users\zaids\Desktop\Start_CUDA.bat
+   (Starts run_cuda.bat, waits for dashboard readiness, then opens browser)
+
+   Option 1 (Project setup run):
+   ─────────────────────────────
+   Double-click: setup_and_run.bat
+    
+   This will:
+   - Install/verify dependencies
+   - Download speech models (first time only)
+   - Start CUDA backend
+   - Then open: http://127.0.0.1:8766 (or use Option 0 for auto-open)
+
+   Option 2 (After first setup / faster restart):
+   ─────────────────────────────
+   Double-click: run_cuda.bat
+
+   Option 3 (Manual/Advanced):
+   ─────────────────────────────
+   1. Open Command Prompt or PowerShell
+   2. Run: cd C:\Users\zaids\CUDA-offline
+   3. Run: python main.py --web-only --wake-word
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎤 HOW TO USE:
+
+   1. Say wake-word to activate:
+      ► "Hey CUDA"
+      ► "Ok CUDA"
+      ► "CUDA"
+      
+      Dashboard shows: "LISTENING" state
+
+   2. Say a command:
+      ► "Open notepad"
+      ► "Open Chrome"
+      ► "What time is it?"
+      ► "System status"
+      
+      Dashboard shows: "THINKING" → "EXECUTING" → "SPEAKING"
+
+   3. Result appears on dashboard:
+      ► Transcript (what was heard)
+      ► Response (CUDA's reply)
+      ► Center orb + circumference waves animate by state/audio
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 TROUBLESHOOTING:
+
+   ❓ No browser window opened?
+   ✓ Open manually: http://127.0.0.1:8766
+
+   ❓ Can't hear voice output?
+   ✓ Check Windows volume and default speakers
+   ✓ Run with debug: python main.py --debug --web-only
+
+   ❓ Microphone not detecting voice?
+   ✓ Check Settings → Sound → Input device
+   ✓ Disable wake-word: python main.py --no-wake-word --web-only
+
+   ❓ Want more accurate speech recognition?
+   ✓ Run: python main.py --medium-stt --web-only
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📍 DASHBOARD INDICATORS:
+
+   IDLE (Cyan-blue)
+   → Waiting for wake-word. System at rest.
+
+   LISTENING (Green)
+   → Microphone active. Capturing your speech.
+
+   THINKING (Blue-violet pulse)
+   → Processing with AI model.
+
+   EXECUTING (Yellow)
+   → Running command (e.g., opening app).
+
+   SPEAKING (Mint wave)
+   → TTS audio playing. Mic muted.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ THAT'S IT! Enjoy your web-based CUDA assistant.
+
+   Questions? Check: README.md in CUDA-offline folder
+

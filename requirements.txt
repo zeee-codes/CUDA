@@ -1,0 +1,8 @@
+beautifulsoup4>=4.12.3
+faster-whisper>=1.0.3
+numpy>=1.26.4
+openwakeword>=0.6.0
+requests>=2.32.3
+sounddevice>=0.4.7
+webrtcvad-wheels>=2.0.14
+websockets>=12.0
